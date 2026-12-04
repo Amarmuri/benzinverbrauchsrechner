@@ -1,0 +1,61 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    background-color: #001a66;
+    color: white;
+    width: 100%;
+}
+.header{
+    background-color: #000d33;
+    width: 100%;
+    height: 100px;
+    text-align: center;
+    margin-top: 0px;
+    padding: 20px;
+}
+#kilometer{
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+#sprit{
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+#kilometer:hover{
+    border-left: 5px #000d33 solid;
+}
+#sprit:hover{
+    border-left: 5px #000d33 solid;
+}
+form{
+    display:grid;
+    width: 30%;
+    text-align: center;
+}
+button{
+    background-color: #000d33;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 10px;
+    color: white;
+    font-weight: 800;
+}
+button:hover{
+    border: 2px solid #000d33;
+    background-color: #001249;
+}
+.main{
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    margin-top: 50px;
+}
+.result{
+    text-align: center;
+    font-weight: bold;
+}

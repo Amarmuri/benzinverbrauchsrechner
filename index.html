@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benzinverbrauch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Benzinverbrauchsrechner</h1>
+        <p>Dieser Benzinverbrauchsrechner berechnet den durchschnittlichen Kraftstoffverbrauch eines Autos pro 100 Kilometer. Grundlage dafür sind die gefahrene Strecke und die dafür getankte Kraftstoffmenge.</p>
+    </div>
+    <div class="main">
+    <form onsubmit="rechnen(); return false;">
+        <input id="kilometer" type="number" placeholder="Bitte die gefahrene Kilometer eingeben" required>
+        <input id="sprit" type="number" placeholder="Bitte die getankte Spritmenge (in Liter) eingeben" required>
+        <button>Rechnen</button>
+    </form>
+    </div>
+    <div class="result">
+    <p id="ergebnis"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
